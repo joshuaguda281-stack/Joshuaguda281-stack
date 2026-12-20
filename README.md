@@ -1,3 +1,4 @@
+[![CoderCard for @Guda](https://coderlegion.com/codercard/Guda.svg)](https://coderlegion.com/user/Guda?ref=7092&utm_source=codercard&utm_medium=embed)
 # Joshua Guda
 
 ### AI Developer & Researcher | Software Engineer | Machine Learning Enthusiast
